@@ -2,7 +2,7 @@
 
 Software engineer with full-time experience building full-stack products. I enjoy working across the whole stack and picking up whatever a problem needs: the tools change, the fundamentals carry over.
 
-**Daily drivers:** TypeScript · React · NestJS · Node.js · Python
+**Daily drivers:** TypeScript · React · NestJS · Node.js · Python · C++ · Java
 
 **Also worked with:** Angular · Express · MongoDB · Docker · GitHub Actions · scikit-learn · PyTorch
 
